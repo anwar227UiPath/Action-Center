@@ -90,7 +90,7 @@
       <AssemblyReference>UiPath.Excel</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="edit_grid" sap:VirtualizedContainerService.HintSize="838,1319.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="edit_grid" sap:VirtualizedContainerService.HintSize="815.6,1319.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="sd:DataTable" Name="DT" />
       <Variable x:TypeArguments="upaf:FormTaskData" Name="TaskObject" />
@@ -138,13 +138,13 @@
         </ActivityAction>
       </ui:ExcelApplicationScope.Body>
     </ui:ExcelApplicationScope>
-    <upaf:CreateFormTask BucketFolderPath="{x:Null}" BucketName="{x:Null}" BulkFormLayout="{x:Null}" DynamicFormPath="{x:Null}" ExternalTag="{x:Null}" Labels="{x:Null}" TimeoutMs="{x:Null}" BulkFormLayoutGuid="dbad1f3c-18e9-4712-a517-a5c302523b37" DisplayName="Create Form Task" EnableBulkEdit="False" EnableDynamicForms="False" EnableV2="False" FolderPath="Develop" FormLayout="%[{&quot;label&quot;:&quot;Edit Grid&quot;,&quot;key&quot;:&quot;table&quot;,&quot;type&quot;:&quot;editgrid&quot;,&quot;input&quot;:true,&quot;tableView&quot;:false,&quot;components&quot;:[{&quot;label&quot;:&quot;Name&quot;,&quot;tableView&quot;:true,&quot;key&quot;:&quot;Name&quot;,&quot;type&quot;:&quot;textfield&quot;,&quot;input&quot;:true},{&quot;label&quot;:&quot;Desired Mobile  Number&quot;,&quot;tableView&quot;:true,&quot;key&quot;:&quot;Mobile&quot;,&quot;type&quot;:&quot;textfield&quot;,&quot;input&quot;:true}]},{&quot;type&quot;:&quot;button&quot;,&quot;label&quot;:&quot;Submit&quot;,&quot;key&quot;:&quot;submit&quot;,&quot;disableOnInvalid&quot;:true,&quot;input&quot;:true,&quot;tableView&quot;:false}]" FormLayoutGuid="82d0b629-437e-4c37-8f84-ec8b06289532" GenerateInputFields="False" sap:VirtualizedContainerService.HintSize="484.8,361.6" sap2010:WorkflowViewState.IdRef="CreateFormTask_1" TaskCatalog="Edit_Data_Grid" TaskOutput="[TaskObject]" TaskPriority="Medium" TaskTitle="Edit Data Grid">
+    <upaf:CreateFormTask BucketFolderPath="{x:Null}" BucketName="{x:Null}" BulkFormLayout="{x:Null}" DynamicFormPath="{x:Null}" ExternalTag="{x:Null}" Labels="{x:Null}" TimeoutMs="{x:Null}" BulkFormLayoutGuid="ac62d476-bd66-463b-be3c-23e9efa55da9" DisplayName="Create Form Task" EnableBulkEdit="False" EnableDynamicForms="False" EnableV2="False" FolderPath="Develop" FormLayout="%[{&quot;label&quot;:&quot;Edit Grid&quot;,&quot;key&quot;:&quot;table&quot;,&quot;type&quot;:&quot;editgrid&quot;,&quot;input&quot;:true,&quot;tableView&quot;:false,&quot;components&quot;:[{&quot;label&quot;:&quot;Name&quot;,&quot;tableView&quot;:true,&quot;key&quot;:&quot;Name&quot;,&quot;type&quot;:&quot;textfield&quot;,&quot;input&quot;:true},{&quot;label&quot;:&quot;Desired Mobile  Number&quot;,&quot;tableView&quot;:true,&quot;key&quot;:&quot;Mobile&quot;,&quot;type&quot;:&quot;textfield&quot;,&quot;input&quot;:true}]},{&quot;type&quot;:&quot;button&quot;,&quot;label&quot;:&quot;Submit&quot;,&quot;key&quot;:&quot;submit&quot;,&quot;disableOnInvalid&quot;:true,&quot;input&quot;:true,&quot;tableView&quot;:false}]" FormLayoutGuid="5624fc60-e156-4aa7-88d6-a1f2bcbb3e91" GenerateInputFields="False" sap:VirtualizedContainerService.HintSize="484.8,361.6" sap2010:WorkflowViewState.IdRef="CreateFormTask_1" TaskCatalog="Edit_Data_Grid" TaskOutput="[TaskObject]" TaskPriority="Medium" TaskTitle="Edit Data Grid">
       <upaf:CreateFormTask.FormData>
         <InOutArgument x:TypeArguments="sd:DataTable" x:Key="table">[DT]</InOutArgument>
       </upaf:CreateFormTask.FormData>
     </upaf:CreateFormTask>
     <upaf:WaitForFormTaskAndResume StatusMessage="{x:Null}" TimeoutMs="{x:Null}" WaitItemDataObject="{x:Null}" DisplayName="Wait for Form Task and Resume" sap:VirtualizedContainerService.HintSize="484.8,174.4" sap2010:WorkflowViewState.IdRef="WaitForFormTaskAndResume_1" TaskAction="[TaskAction]" TaskInput="[TaskObject]" TaskOutput="[Task]" />
-    <ui:OutputDataTable DataTable="[DT]" DisplayName="Output Data Table as Text" sap:VirtualizedContainerService.HintSize="449.6,112.8" sap2010:WorkflowViewState.IdRef="OutputDataTable_1" Text="[text]" />
-    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="449.6,108.8" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[text]" />
+    <ui:OutputDataTable DataTable="[DT]" DisplayName="Output Data Table as Text" sap:VirtualizedContainerService.HintSize="484.8,112.8" sap2010:WorkflowViewState.IdRef="OutputDataTable_1" Text="[text]" />
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="484.8,108.8" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[text]" />
   </Sequence>
 </Activity>

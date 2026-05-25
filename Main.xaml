@@ -93,7 +93,7 @@
       <AssemblyReference>System.Collections.Specialized</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="838,4167.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="902,4264.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="ReAmount" />
       <Variable x:TypeArguments="x:String" Name="RE_Amount" />
@@ -113,7 +113,7 @@
         <OutArgument x:TypeArguments="x:String">[ReAmount]</OutArgument>
       </ui:InputDialog.Result>
     </ui:InputDialog>
-    <upaf:CreateFormTask BucketFolderPath="{x:Null}" BucketName="{x:Null}" BulkFormLayout="{x:Null}" DynamicFormPath="{x:Null}" ExternalTag="{x:Null}" Labels="{x:Null}" TimeoutMs="{x:Null}" BulkFormLayoutGuid="5899c051-ba3d-47e1-92c0-57f054d96513" DisplayName="Create Form Task" EnableBulkEdit="False" EnableDynamicForms="False" EnableV2="False" FolderPath="Develop" FormLayout="%[{&quot;label&quot;:&quot;Requested Amount&quot;,&quot;disabled&quot;:true,&quot;tableView&quot;:true,&quot;key&quot;:&quot;in_ReAmount&quot;,&quot;type&quot;:&quot;textfield&quot;,&quot;input&quot;:true},{&quot;label&quot;:&quot;Approved Amount&quot;,&quot;tableView&quot;:true,&quot;key&quot;:&quot;Out_ApproveAmount&quot;,&quot;type&quot;:&quot;textfield&quot;,&quot;input&quot;:true},{&quot;label&quot;:&quot;Grant Amount&quot;,&quot;disableOnInvalid&quot;:true,&quot;tableView&quot;:true,&quot;key&quot;:&quot;Approved&quot;,&quot;custom&quot;:&quot;instance.emit('executeDoBlock', instance.component);&quot;,&quot;type&quot;:&quot;button&quot;,&quot;input&quot;:true,&quot;alwaysEnabled&quot;:false,&quot;isResetData&quot;:false},{&quot;mask&quot;:false,&quot;customClass&quot;:&quot;uipath-button-container&quot;,&quot;tableView&quot;:true,&quot;alwaysEnabled&quot;:false,&quot;type&quot;:&quot;table&quot;,&quot;input&quot;:false,&quot;key&quot;:&quot;key&quot;,&quot;label&quot;:&quot;label&quot;,&quot;rows&quot;:[[{&quot;components&quot;:[{&quot;label&quot;:&quot;Reject&quot;,&quot;tableView&quot;:false,&quot;key&quot;:&quot;Rejected&quot;,&quot;custom&quot;:&quot;instance.emit('executeDoBlock', instance.component);&quot;,&quot;input&quot;:true,&quot;type&quot;:&quot;button&quot;,&quot;isResetData&quot;:false}]},{&quot;components&quot;:[]},{&quot;components&quot;:[]},{&quot;components&quot;:[]},{&quot;components&quot;:[]},{&quot;components&quot;:[]}]],&quot;numRows&quot;:1,&quot;numCols&quot;:6,&quot;reorder&quot;:false}]" FormLayoutGuid="0afa373e-aa29-4495-9aac-c067a61dec7c" GenerateInputFields="True" sap:VirtualizedContainerService.HintSize="520,361.6" sap2010:WorkflowViewState.IdRef="CreateFormTask_1" TaskCatalog="Approval Reimbursement" TaskOutput="[TaskObject]" TaskPriority="Medium" TaskTitle="Please approve the expense reimbursement ">
+    <upaf:CreateFormTask BucketFolderPath="{x:Null}" BucketName="{x:Null}" BulkFormLayout="{x:Null}" DynamicFormPath="{x:Null}" ExternalTag="{x:Null}" Labels="{x:Null}" TimeoutMs="{x:Null}" BulkFormLayoutGuid="e4ac0db4-723a-4537-b0a0-4ad8f3bf7a4b" DisplayName="Create Form Task" EnableBulkEdit="False" EnableDynamicForms="False" EnableV2="False" FolderPath="Develop" FormLayout="%[{&quot;label&quot;:&quot;Requested Amount&quot;,&quot;disabled&quot;:true,&quot;tableView&quot;:true,&quot;key&quot;:&quot;in_ReAmount&quot;,&quot;type&quot;:&quot;textfield&quot;,&quot;input&quot;:true},{&quot;label&quot;:&quot;Approved Amount&quot;,&quot;tableView&quot;:true,&quot;key&quot;:&quot;Out_ApproveAmount&quot;,&quot;type&quot;:&quot;textfield&quot;,&quot;input&quot;:true},{&quot;label&quot;:&quot;Grant Amount&quot;,&quot;disableOnInvalid&quot;:true,&quot;tableView&quot;:true,&quot;key&quot;:&quot;Approved&quot;,&quot;custom&quot;:&quot;instance.emit('executeDoBlock', instance.component);&quot;,&quot;type&quot;:&quot;button&quot;,&quot;input&quot;:true,&quot;alwaysEnabled&quot;:false,&quot;isResetData&quot;:false},{&quot;mask&quot;:false,&quot;customClass&quot;:&quot;uipath-button-container&quot;,&quot;tableView&quot;:true,&quot;alwaysEnabled&quot;:false,&quot;type&quot;:&quot;table&quot;,&quot;input&quot;:false,&quot;key&quot;:&quot;key&quot;,&quot;label&quot;:&quot;label&quot;,&quot;rows&quot;:[[{&quot;components&quot;:[{&quot;label&quot;:&quot;Reject&quot;,&quot;tableView&quot;:false,&quot;key&quot;:&quot;Rejected&quot;,&quot;custom&quot;:&quot;instance.emit('executeDoBlock', instance.component);&quot;,&quot;input&quot;:true,&quot;type&quot;:&quot;button&quot;,&quot;isResetData&quot;:false}]},{&quot;components&quot;:[]},{&quot;components&quot;:[]},{&quot;components&quot;:[]},{&quot;components&quot;:[]},{&quot;components&quot;:[]}]],&quot;numRows&quot;:1,&quot;numCols&quot;:6,&quot;reorder&quot;:false}]" FormLayoutGuid="30b8b4ea-4ca8-48d8-9e3f-da3cdeb7aec1" GenerateInputFields="True" sap:VirtualizedContainerService.HintSize="520,361.6" sap2010:WorkflowViewState.IdRef="CreateFormTask_1" TaskCatalog="Approval Reimbursement" TaskOutput="[TaskObject]" TaskPriority="Medium" TaskTitle="Please approve the expense reimbursement ">
       <upaf:CreateFormTask.FormData>
         <InArgument x:TypeArguments="x:String" x:Key="in_ReAmount">[ReAmount]</InArgument>
         <OutArgument x:TypeArguments="x:String" x:Key="Out_ApproveAmount">[ApproveAmount]</OutArgument>
@@ -166,12 +166,23 @@
         </Sequence>
       </ui:CommentOut.Body>
     </ui:CommentOut>
-    <upat:AssignTasks FailedTaskAssignments="{x:Null}" Group="{x:Null}" TaskUserAssignments="{x:Null}" TimeoutMs="{x:Null}" DisplayName="Assign Tasks" EnableMultipleAssignments="False" FolderPath="Develop" sap:VirtualizedContainerService.HintSize="520,376" sap2010:WorkflowViewState.IdRef="AssignTasks_1" MigrateV144="False" TaskAssignmentType="Assign" TaskId="[TaskObject.Id.GetValueOrDefault()]" UserNameOrEmail="anwarreshma11@gmail.com">
-      <upat:AssignTasks.AssignmentCriteria>
-        <upat:Criteria Description="SingleUserDescription" Id="SingleUser" Name="Activity_AssignTasks_AssignmentCriteria_SingleUserName" />
-      </upat:AssignTasks.AssignmentCriteria>
-    </upat:AssignTasks>
-    <upat:CompleteTask Data="{x:Null}" TimeoutMs="{x:Null}" Action="Approved" DisplayName="Complete Task" sap:VirtualizedContainerService.HintSize="520,226.4" sap2010:WorkflowViewState.IdRef="CompleteTask_1" TaskId="[TaskObject.Id.GetValueOrDefault()]" />
+    <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="520,764" sap2010:WorkflowViewState.IdRef="CommentOut_5">
+      <ui:CommentOut.Body>
+        <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,653.6" sap2010:WorkflowViewState.IdRef="Sequence_9">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <upat:AssignTasks FailedTaskAssignments="{x:Null}" Group="{x:Null}" TaskUserAssignments="{x:Null}" TimeoutMs="{x:Null}" DisplayName="Assign Tasks" EnableMultipleAssignments="False" FolderPath="Develop" sap:VirtualizedContainerService.HintSize="416,376" sap2010:WorkflowViewState.IdRef="AssignTasks_1" MigrateV144="False" TaskAssignmentType="Assign" TaskId="[TaskObject.Id.GetValueOrDefault()]" UserNameOrEmail="anwarreshma11@gmail.com">
+            <upat:AssignTasks.AssignmentCriteria>
+              <upat:Criteria Description="SingleUserDescription" Id="SingleUser" Name="Activity_AssignTasks_AssignmentCriteria_SingleUserName" />
+            </upat:AssignTasks.AssignmentCriteria>
+          </upat:AssignTasks>
+          <upat:CompleteTask Data="{x:Null}" TimeoutMs="{x:Null}" Action="Approved" DisplayName="Complete Task" sap:VirtualizedContainerService.HintSize="416,217.6" sap2010:WorkflowViewState.IdRef="CompleteTask_1" TaskId="[TaskObject.Id.GetValueOrDefault()]" />
+        </Sequence>
+      </ui:CommentOut.Body>
+    </ui:CommentOut>
     <upaf:WaitForFormTaskAndResume StatusMessage="{x:Null}" TaskOutput="{x:Null}" TimeoutMs="{x:Null}" WaitItemDataObject="{x:Null}" DisplayName="Wait for Form Task and Resume" sap:VirtualizedContainerService.HintSize="520,174.4" sap2010:WorkflowViewState.IdRef="WaitForFormTaskAndResume_1" TaskAction="[TaskAction]" TaskInput="[TaskObject]" />
     <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="520,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[TaskAction]" />
     <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="520,279.2" sap2010:WorkflowViewState.IdRef="CommentOut_3">
@@ -186,7 +197,7 @@
         </Sequence>
       </ui:CommentOut.Body>
     </ui:CommentOut>
-    <Switch x:TypeArguments="x:String" DisplayName="Switch" Expression="[TaskAction]" sap:VirtualizedContainerService.HintSize="520,1066.4" sap2010:WorkflowViewState.IdRef="Switch`1_1">
+    <Switch x:TypeArguments="x:String" DisplayName="Switch" Expression="[TaskAction]" sap:VirtualizedContainerService.HintSize="520,1002.4" sap2010:WorkflowViewState.IdRef="Switch`1_1">
       <Switch.Default>
         <Sequence DisplayName="Default" sap:VirtualizedContainerService.HintSize="518.4,89.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
           <sap:WorkflowViewStateService.ViewState>
@@ -202,7 +213,7 @@
           <x:Boolean x:Key="IsPinned">False</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <Sequence x:Key="Approved" DisplayName="Body" sap:VirtualizedContainerService.HintSize="518.4,504.8" sap2010:WorkflowViewState.IdRef="Sequence_3">
+      <Sequence x:Key="Approved" DisplayName="Case - Approved" sap:VirtualizedContainerService.HintSize="518.4,504.8" sap2010:WorkflowViewState.IdRef="Sequence_3">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -222,7 +233,7 @@
           </ui:CommentOut.Body>
         </ui:CommentOut>
       </Sequence>
-      <Sequence x:Key="Rejected" DisplayName="Body" sap:VirtualizedContainerService.HintSize="518.4,225.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
+      <Sequence x:Key="Rejected" DisplayName="Case - Rejected" sap:VirtualizedContainerService.HintSize="518.4,225.6" sap2010:WorkflowViewState.IdRef="Sequence_4">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
